@@ -3,3 +3,4 @@
 |SL.NO|Student name|SRN|Student's hobbies |
 |-----|------------|---|------------------|
 |1|Rohan abbayya|01fe21bc230|playing games|
+|2|Goutam|01fe21bec240|playing basketball|
